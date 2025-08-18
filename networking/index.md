@@ -1,6 +1,6 @@
 ---
 layout: default
 ---
-networking info
 
-[Login Flow](login.md)
+- [Login Flow](login.md): An overview of the login process.
+- [Packet Types](packet.md): An overview of the different packet types used in the networking system.

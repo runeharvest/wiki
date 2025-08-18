@@ -10,7 +10,13 @@ sequenceDiagram
     participant Client
     participant Login
 
-    Client->>Login: VCS Request
-    Login-->>Client: VCS Response
-    Client->>Login: CSD Request
+    Client->>Login: VLP Request
+    Login-->>Client: VLP Response
+    Client->>Login: SCS Request
+    Login-->>Client: CS Response
 ```
+
+Packet Links
+- [VLP](packet.md#vlp)
+- [SCS](packet.md#scs)
+- [CS](packet.md#cs)
