@@ -4,8 +4,30 @@
     <meta charset="utf-8">
     <title>My Dark Mode Site</title>
     <link rel="stylesheet" href="dark-mode.css">
+    <style>
+      .top-menu {
+        background: #222;
+        padding: 1em;
+        display: flex;
+        gap: 2em;
+      }
+      .top-menu a {
+        color: #90caf9;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      .top-menu a:hover {
+        text-decoration: underline;
+      }
+    </style>
   </head>
   <body>
+    <nav class="top-menu">
+      <a href="/networking/">Networking</a>
+      <a href="/toolkit/">Toolkit</a>
+      <a href="/client/">Client</a>
+      <a href="/server/">Server</a>
+    </nav>
     {{ content }}
   </body>
 </html>
