@@ -31,7 +31,16 @@
     {{ content }}
     <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
     <script>
-      mermaid.initialize({ startOnLoad: true });
+        mermaid.initialize({ startOnLoad: true });
+        document.addEventListener("DOMContentLoaded", () => {
+        document.querySelectorAll("code.language-mermaid").forEach(block => {
+            const container = document.createElement("div");
+            container.className = "mermaid";
+            container.innerHTML = block.textContent;
+            block.parentNode.replaceWith(container);
+        });
+        mermaid.init();
+        });
     </script>
   </body>
 </html>
