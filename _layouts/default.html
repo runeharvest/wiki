@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <title>My Dark Mode Site</title>
-    <link rel="stylesheet" href="dark-mode.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
     <style>
       .top-menu {
         background: #222;
@@ -23,10 +23,10 @@
   </head>
   <body>
     <nav class="top-menu">
-      <a href="/networking/">Networking</a>
-      <a href="/toolkit/">Toolkit</a>
-      <a href="/client/">Client</a>
-      <a href="/server/">Server</a>
+      <a href="{{ site.baseurl }}/networking/">Networking</a>
+      <a href="{{ site.baseurl }}/toolkit/">Toolkit</a>
+      <a href="{{ site.baseurl }}/client/">Client</a>
+      <a href="{{ site.baseurl }}/server/">Server</a>
     </nav>
     {{ content }}
   </body>
