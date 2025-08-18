@@ -31,7 +31,7 @@
     {{ content }}
     <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
     <script>
-        mermaid.initialize({ startOnLoad: true });
+        mermaid.initialize({ startOnLoad: true, theme: "dark" });
         document.addEventListener("DOMContentLoaded", () => {
         document.querySelectorAll("code.language-mermaid").forEach(block => {
             const container = document.createElement("div");

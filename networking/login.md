@@ -6,9 +6,11 @@ title: Login Flow
 # Login
 
 ```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+sequenceDiagram
+    participant Client
+    participant Login
+
+    Client->>Login: VCS Request
+    Login-->>Client: VCS Response
+    Client->>Login: CSD Request
 ```
