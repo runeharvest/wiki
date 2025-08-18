@@ -1,0 +1,11 @@
+/* dark-mode.css */
+body {
+  background-color: #181818 !important;
+  color: #e0e0e0 !important;
+}
+
+a {
+  color: #90caf9 !important;
+}
+
+/* Add more selectors as needed for your content */
