@@ -11,12 +11,10 @@ sequenceDiagram
     participant Login
 
     Client->>Login: VLP Request
-    Login-->>Client: VLP Response
-    Client->>Login: SCS Request
-    Login-->>Client: CS Response
+    Login-->>Client: VLP Response (fail if reason)
+    Client->>Login: CS Request
+    Login-->>Welcome: SCS Request (fail if reason)
+    Login-->>Welcome: SCS Request (fail if reason)
+    Welcome-->>Frontend: SCS Request (fail if reason)
+    Frontend->>Login: SCS Request
 ```
-
-Packet Links
-- [VLP](packet.md#vlp)
-- [SCS](packet.md#scs)
-- [CS](packet.md#cs)
